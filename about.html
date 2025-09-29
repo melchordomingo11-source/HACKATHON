@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orbital Horizon</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="video-background-container">
+        <video src="https://github.com/gabcabrera69-cpu/HackathonWeb/raw/refs/heads/main/assets/1%20(1).mp4" autoplay loop muted playsinline></video>
+    </div>
+
+    <a href="index.html" class="logo-container">
+        <img src="https://i.imgur.com/YZwEU6F.png" alt="Orbital Horizon Logo" class="logo">
+    </a>
+
+    <nav class="top-nav">
+        <ul>
+            <li><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="about.html" class="nav-link active"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="data-processing.html" class="nav-link"><i class="fas fa-server"></i> Data Processing</a></li>
+            <li><a href="planet.html" class="nav-link"><i class="fas fa-meteor"></i> Interactive Simulator</a></li>
+            <li><a href="team.html" class="nav-link"><i class="fas fa-users"></i> The Team</a></li>
+        </ul>
+    </nav>
+
+    <nav class="side-nav">
+        <ul>
+            <li><a href="#about" class="nav-link active"><i class="fas fa-info-circle"></i> About</a></li>
+            <li><a href="#demo" class="nav-link"><i class="fas fa-images"></i> Project Demo</a></li>
+            <li><a href="#methodology" class="nav-link"><i class="fas fa-cogs"></i> Methodology</a></li>
+        </ul>
+    </nav>
+
+    <main class="content-main">
+        <!-- About Section -->
+        <section id="about" class="fade-in-section">
+            <div class="section-video-background">
+                <video src="https://github.com/gabcabrera69-cpu/HackathonWeb/raw/refs/heads/main/assets/3194277-hd_1920_1080_30fps.mp4" autoplay loop muted playsinline></video>
+            </div>
+            <div class="section-content">
+                <h1>Orbital Horizon</h1>
+                <p class="center-text">The Limit to Vision.<br><br></p>
+                <p class="justified-text">
+                    Orbital Horizon is a project that uses machine learning to identify exoplanets from large NASA datasets. 
+                    Our goal is to make this data more accessible and help uncover new planets hidden within the data from missions like Kepler and TESS. 
+                    Try the simulator <a href="planet.html" style="color: #0474cf;">here</a>.
+                </p>
+                <h2 class="section-title">About</h2>
+                <p class="justified-text">
+                    Exoplanetary identification is becoming increasingly popular in astronomy. Missions like Kepler, K2, and TESS have collected massive datasets. 
+                    Orbital Horizon leverages this data with machine learning to identify exoplanets efficiently.
+                </p>
+            </div>
+        </section>
+
+        <!-- Project Demo Section -->
+        <section id="demo" class="gallery-section fade-in-section">
+            <div class="section-video-background">
+                <video src="https://github.com/gabcabrera69-cpu/HackathonWeb/raw/refs/heads/main/assets/3%20(1).mp4" autoplay loop muted playsinline></video>
+            </div>
+            <div class="section-content">
+                <h2 class="section-title">Project Demo</h2>
+                <div class="video-container">
+                    <iframe width="1312" height="738" src="https://www.youtube.com/embed/Wgbjt81N7xo" title="Project Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <!-- Methodology Section -->
+        <section id="methodology" class="fade-in-section">
+            <div class="section-video-background">
+                <video src="https://github.com/gabcabrera69-cpu/HackathonWeb/raw/refs/heads/main/assets/4%20(1).mp4" autoplay loop muted playsinline></video>
+            </div>
+            <div class="section-content">
+                <h2 class="section-title">Methodology</h2>
+                <p class="justified-text">Under Construction!</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <div class="chatbot-icon" onclick="toggleChat()">
+            <img src="https://i.imgur.com/9S44Fwz.png" alt="Chatbot Icon">
+        </div>
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <h3>Astra</h3>
+                <span class="close-btn" onclick="toggleChat()">&times;</span>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="bot-message">Hello! I'm Astra, your AI assistant for Orbital Horizon and space-related questions. Ask me anything!</div>
+            </div>
+            <div class="chat-input-container">
+                <input type="text" id="chat-input" placeholder="Ask a question..." onkeypress="handleKeyPress(event)">
+                <button id="send-btn" onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Technological Institute of the Philippines</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script src="chatbot.js"></script>
+</body>
+</html>
